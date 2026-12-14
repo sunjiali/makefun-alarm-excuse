@@ -1,4 +1,7 @@
-"""The excuse your alarm clock gave, in its own voice."""
+"""The excuse your alarm clock gave, in its own voice.
+
+Written for the make.fun one-line bounty; entry.txt holds the line.
+"""
 
 import os
 from pathlib import Path
